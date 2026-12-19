@@ -36,12 +36,13 @@ No MCP server or `comment_check` tool is exposed.
 ## Local Development
 
 ```bash
-npm install
-npm test
-npm run typecheck
-npm run check
+bun install --frozen-lockfile
+bun run check
+bun run test
 npm pack --dry-run
 ```
+
+Development uses Bun 1.5.0 and Node 22.12+ (22.x) or Node 24. Run `bun run lint:fix` to fix lint and format issues. The installed plugin only needs Node 20 or newer.
 
 Smoke-test the hook:
 
@@ -72,7 +73,7 @@ enabled = true
 ## Branch Rules and Releases
 
 - `main` is protected by `.github/branch-ruleset.json`.
-- CI runs Node 20 and 22 on Ubuntu, macOS, and Windows.
+- CI tests the installed npm package with Node 20 and 22 on Ubuntu, macOS, and Windows.
 - Releases are GitHub Releases tagged as `v<semver>`.
 - Publishing runs from the `publish` workflow after a GitHub Release is published.
 

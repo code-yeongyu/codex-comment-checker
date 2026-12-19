@@ -1,0 +1,23 @@
+[fmt]
+useTabs = true
+tabWidth = 3
+printWidth = 120
+
+[lint.rules]
+"import/no-default-export" = "error"
+"no-restricted-syntax" = ["error", "TSEnumDeclaration"]
+"typescript/no-non-null-assertion" = "error"
+"typescript/consistent-type-imports" = "error"
+"prefer-const" = "error"
+"typescript/no-explicit-any" = "error"
+"typescript/ban-ts-comment" = ["error", { ts-expect-error = true }]
+"unicorn/prefer-node-protocol" = "off"
+"dot-notation" = "off"
+"no-control-regex" = "off"
+"typescript/no-empty-interface" = "off"
+"typescript/no-empty-object-type" = ["error", { allowInterfaces = "always" }]
+
+[[lint.overrides]]
+files = ["vitest.config.ts"]
+[lint.overrides.rules]
+"import/no-default-export" = "off"
