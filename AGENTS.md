@@ -12,11 +12,11 @@ Conventions for human contributors and AI agents working on this repository.
 
 ## Commands
 
-- `npm install` - install dependencies.
-- `npm test` - run vitest once.
-- `npm run typecheck` - strict TypeScript check.
-- `npm run check` - type check, biome, and build.
-- `npm pack --dry-run` - release package smoke test.
+- `bun install --frozen-lockfile` - install.
+- `bun run test` - run Vitest.
+- `bun run typecheck` - strict types.
+- `bun run check` - types, lint, formatting, build.
+- `npm pack --dry-run` - inspect tarball.
 - `node dist/cli.js hook post-tool-use < fixture.json` - smoke-test the Codex hook.
 
 ## Constraints
